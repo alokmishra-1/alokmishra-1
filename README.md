@@ -18,7 +18,7 @@
 
 <br/>
 
-<img src="./alok-coding-boy.gif" width="560" alt="Animated illustration of a developer coding at a dual-monitor desk" />
+<img src="./coding-boy.gif" width="560" alt="Animated illustration of a developer coding at a dual-monitor desk" />
 
 <br/>
 
