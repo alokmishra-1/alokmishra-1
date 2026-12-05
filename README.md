@@ -117,8 +117,8 @@ const alok = {
 ## `./github-stats`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alokmishra-1&show_icons=true&hide_border=true&bg_color=050816&title_color=00E676&icon_color=00E676&text_color=E5E7EB" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alokmishra-1&layout=compact&hide_border=true&bg_color=050816&title_color=00E676&text_color=E5E7EB" alt="Most-used programming languages" />
+  <!-- <img height="165" src="https://github-readme-stats.vercel.app/api?username=alokmishra-1&show_icons=true&hide_border=true&bg_color=050816&title_color=00E676&icon_color=00E676&text_color=E5E7EB" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alokmishra-1&layout=compact&hide_border=true&bg_color=050816&title_color=00E676&text_color=E5E7EB" alt="Most-used programming languages" /> -->
   <br/>
   <img src="https://streak-stats.demolab.com?user=alokmishra-1&hide_border=true&background=050816&ring=00E676&fire=00E676&currStreakLabel=00E676&sideLabels=E5E7EB&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
 </div>
