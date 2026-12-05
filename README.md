@@ -1,17 +1,140 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Alok Mishra
-====================================================================================================================================
+<!--
+  Alok Mishra | GitHub Profile README
 
+  Files required in this repository root:
+  - README.md
+  - coding-boy.gif
 
-----------
+  Profile repository: alokmishra-1
+-->
 
-* 🌍  I'm based in India
-* ✉️  You can contact me at [legendmighty16@gmail.com](mailto:legendmighty16@gmail.com)
-* 🧠  My Skills => HTML,CSS,JAVA SCRIPT,REACT,C++,C,Node.js,PostgreSQL,SQL,Express.js
+<div align="center">
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" alt="C" title="C" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored-dark.svg" alt="MacOS" title="MacOS" width="36" height="36" /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0b3d2e,100:00c853&height=190&section=header&text=ALOK%20MISHRA&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=BUILDING%20%7C%20LEARNING%20%7C%20SHIPPING&descAlignY=58&descSize=15" width="100%" alt="Dark green profile header" />
+
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=00E676&center=true&vCenter=true&width=700&lines=Aspiring+Full+Stack+Developer;AI+%26+ML+Undergraduate;Building+with+React%2C+Node.js+%26+PostgreSQL;Learning+by+building+real+projects" alt="Animated typing introduction" />
+</a>
+
+<br/>
+
+<img src="./alok-coding-boy.gif" width="560" alt="Animated illustration of a developer coding at a dual-monitor desk" />
+
+<br/>
+
+**Aspiring Full Stack Developer | B.Tech — AI & ML**
+
+*I enjoy turning ideas into useful web applications — learning by building, debugging, and improving real projects.*
+
+<br/>
+
+<a href="https://github.com/alokmishra-1">
+  <img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+</a>
+<a href="https://www.linkedin.com/in/alok-mishra-4768b62aa/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
+</a>
+<a href="mailto:alokmishra8266@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email contact" />
+</a>
+
+</div>
+
+---
+
+## `whoami` — About Me
+
+```js
+const alok = {
+  name: "Alok Mishra",
+  role: "Aspiring Full Stack Developer",
+  education: "B.Tech — AI & ML",
+  focus: [
+    "Frontend Development",
+    "Backend Development",
+    "REST API Development",
+    "Relational Databases"
+  ],
+  currentlyImproving: [
+    "Node.js and Express.js",
+    "PostgreSQL and database design",
+    "Authentication and authorization",
+    "Deployment and production workflows"
+  ],
+  mindset: "Learn it. Build it. Improve it."
+};
+```
+
+- I am building my skills across frontend and backend development.
+- I enjoy understanding how applications work from UI to database.
+- I learn by creating projects, testing APIs, and debugging real issues.
+- My current focus is becoming stronger at backend development and full-stack application building.
+
+## `./tech-stack --list`
+
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,js" alt="C, C++ and JavaScript" />
 </p>
 
-### Socials
+**Frontend**
 
-<p align="left"> <a href="https://www.github.com/alokmishra-1" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.x.com/alokmishra_2" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" alt="Twitter" title="Twitter" /> </picture> </a> <a href="https://www.linkedin.com/in/alok-mishra-4768b62aa" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a> <a href="https://discord.com/users/alokmishra.1" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" alt="Discord" title="Discord" /> </picture> </a></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" alt="HTML, CSS, React, Tailwind CSS and Vite" />
+</p>
+
+**Backend & Database**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres" alt="Node.js, Express.js and PostgreSQL" />
+</p>
+
+**Developer Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, Visual Studio Code and Postman" />
+</p>
+
+**Also worked with / explored:** Neon (hosted PostgreSQL), pgAdmin, Render, Axios, React Router, Context API, Firebase and Leaflet.
+
+## `./featured-projects`
+
+| Project | Description | Links |
+|---|---|---|
+| **PERN Todo App** | Task-management application built with the PERN stack, including CRUD operations and PostgreSQL database integration. | [Source Code](https://github.com/alokmishra-1/todo) · [Live Demo](https://frontend-y69a.onrender.com/) |
+| **Hotel Booking System** | Full-stack booking application with hotels, rooms, availability checks, user authentication and booking workflows. | [Source Code](https://github.com/alokmishra-1/hotel-booking) · [Live Demo](https://hotel-booking-1-iu8n.onrender.com/) |
+
+## `git status` — Current Focus
+
+- [x] Building full-stack projects while strengthening core concepts
+- [x] Practising frontend and backend integration
+- [ ] Deepening Node.js and Express.js knowledge
+- [ ] Improving PostgreSQL and database design
+- [ ] Practising authentication, authorization and API security
+- [ ] Learning deployment and production workflows
+
+## `./github-stats`
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alokmishra-1&show_icons=true&hide_border=true&bg_color=050816&title_color=00E676&icon_color=00E676&text_color=E5E7EB" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alokmishra-1&layout=compact&hide_border=true&bg_color=050816&title_color=00E676&text_color=E5E7EB" alt="Most-used programming languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=alokmishra-1&hide_border=true&background=050816&ring=00E676&fire=00E676&currStreakLabel=00E676&sideLabels=E5E7EB&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+</div>
+
+## `connect --with-me`
+
+<div align="center">
+
+**Open to learning, collaboration, and building useful things with other developers.**
+
+<a href="https://github.com/alokmishra-1">GitHub</a> ·
+<a href="https://www.linkedin.com/in/alok-mishra-4768b62aa/">LinkedIn</a> ·
+<a href="mailto:alokmishra8266@gmail.com">Email</a>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c853,50:0b3d2e,100:050816&height=100&section=footer" width="100%" alt="Dark green profile footer" />
+
+</div>
