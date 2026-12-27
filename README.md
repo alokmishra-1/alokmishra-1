@@ -75,7 +75,7 @@ const alok = {
 **Programming Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,js" alt="C, C++ and JavaScript" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,js" alt="Python and JavaScript" />
 </p>
 
 **Frontend**
